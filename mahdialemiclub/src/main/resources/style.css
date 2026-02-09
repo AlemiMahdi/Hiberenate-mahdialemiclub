@@ -1,0 +1,122 @@
+.background_style {
+    -fx-padding: 10;
+    -fx-background-color: #dddddd;
+}
+.menu-button {
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 8 15;
+}
+
+.menu-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.377);
+}
+
+.main-borderpane {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #66cdaa,
+        #008080
+    );
+}
+.member-page {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #a0c4ff,
+        #4a90e2
+    );
+}
+
+.item-page {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #c8e6c9,
+        #4caf50
+    );
+}
+
+.rental-page {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #ffe0b2,
+        #ff9800
+    );
+}
+
+.financial-page {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #ede6b0,
+        #bdb76b
+    );
+}
+.table-view {
+    -fx-font-size: 14px;
+    -fx-background-color: rgba(255, 255, 255, 0.9);
+    -fx-table-cell-border-color: transparent;
+}
+
+.table-row-cell {
+    -fx-padding: 8 0 8 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: rgba(0, 0, 0, 0.1);
+}
+
+.table-view .column-header,
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+}
+
+.default-grafik-button {
+    -fx-background-radius: 6;
+    -fx-background-insets: 0, 1, 2;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 25px;
+    -fx-min-height: 44px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 6, 0.2, 0, 2);
+    -fx-cursor: hand;
+}
+
+.blue-button:hover {
+    -fx-background-color: #546bfb, linear-gradient(#7384ff, #546bfb),
+        linear-gradient(#6e80fc, #546bfb);
+}
+.blue-button {
+    -fx-background-color: #405cf5, linear-gradient(#6371f5, #405cf5),
+        linear-gradient(#5a6ff0, #405cf5);
+}
+.green-button {
+    -fx-background-color: #4caf50, linear-gradient(#66bb6a, #4caf50),
+        linear-gradient(#5fae68, #4caf50);
+}
+
+.green-button:hover {
+    -fx-background-color: #3b8d42, linear-gradient(#66bb6a, #3b8d42),
+        linear-gradient(#5fae68, #3b8d42);
+}
+.orange-button {
+    -fx-background-color: #ff9800, linear-gradient(#ffb74d, #ff9800),
+        linear-gradient(#ffad33, #ff9800);
+}
+
+.orange-button:hover {
+    -fx-background-color: #e68900, linear-gradient(#ffb74d, #e68900),
+        linear-gradient(#ffad33, #e68900);
+}
+.gold-button {
+    -fx-background-color: #bdb76b, linear-gradient(#d6d098, #bdb76b),
+        linear-gradient(#ccc67a, #bdb76b);
+}
+
+.gold-button:hover {
+    -fx-background-color: #a69f5c, linear-gradient(#d6d098, #a69f5c),
+        linear-gradient(#ccc67a, #a69f5c);
+}
